@@ -140,13 +140,13 @@ Newsroom copilots and autonomous research agents running in **Claude Desktop, Cu
 
 ### Copy-Paste MCP Configuration (`mcp.json` / `claude_desktop_config.json`)
 
-Replace `<YOUR_APIFY_API_TOKEN>` with your Apify API token and `<YOUR_ACTOR_USERNAME>` with the publisher namespace (or select `prediction-market-reality-mcp` in your Apify MCP toolset):
+Replace `<YOUR_APIFY_API_TOKEN>` with your Apify API token and `HadayaLab` with the publisher namespace (or select `prediction-market-reality-mcp` in your Apify MCP toolset):
 
 ```json
 {
   "mcpServers": {
     "apify-prediction-reality": {
-      "url": "https://mcp.apify.com?actors=<YOUR_ACTOR_USERNAME>/prediction-market-reality-mcp",
+      "url": "https://mcp.apify.com?actors=HadayaLab/prediction-market-reality-mcp",
       "headers": {
         "Authorization": "Bearer <YOUR_APIFY_API_TOKEN>"
       }

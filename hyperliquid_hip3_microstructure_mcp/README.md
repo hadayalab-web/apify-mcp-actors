@@ -64,13 +64,13 @@ Connect AI agents and IDE assistants to `hyperliquid-hip3-microstructure-mcp` th
 
 ### Streamable HTTP MCP Configuration (Cursor, Antigravity, Claude Code)
 
-Add the following server entry to `.cursor/mcp.json`, your Antigravity MCP settings, or your MCP client configuration file, replacing `<YOUR_APIFY_API_TOKEN>` with your Apify API token (and `<ACTOR_OWNER>` with the Actor's Apify namespace if pinning to a single tool):
+Add the following server entry to `.cursor/mcp.json`, your Antigravity MCP settings, or your MCP client configuration file, replacing `<YOUR_APIFY_API_TOKEN>` with your Apify API token (and `HadayaLab` with the Actor's Apify namespace if pinning to a single tool):
 
 ```json
 {
   "mcpServers": {
     "hyperliquid-hip3-microstructure": {
-      "url": "https://mcp.apify.com?actors=<ACTOR_OWNER>/hyperliquid-hip3-microstructure-mcp",
+      "url": "https://mcp.apify.com?actors=HadayaLab/hyperliquid-hip3-microstructure-mcp",
       "headers": {
         "Authorization": "Bearer <YOUR_APIFY_API_TOKEN>"
       }
@@ -94,7 +94,7 @@ For MCP clients that require a local `stdio` command wrapper in `claude_desktop_
         "-y",
         "@apify/actors-mcp-server",
         "--actors",
-        "<ACTOR_OWNER>/hyperliquid-hip3-microstructure-mcp"
+        "HadayaLab/hyperliquid-hip3-microstructure-mcp"
       ],
       "env": {
         "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
