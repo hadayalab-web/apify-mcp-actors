@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hadayalab-apify-mcp-actors"
+version = "0.2.0"
+description = "Deterministic public-API financial XBRL, perpetual DEX microstructure, and parimutuel de-vigging telemetry normalizers for MCP clients and AI research agents."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+  { name = "Hajime Chiba", email = "contact@hadayalab.com" }
+]
+dependencies = [
+  "httpx>=0.27.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["."]
