@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "prediction-market-reality-mcp",
-  "title": "Prediction Market Reality & Crowd-Distortion Card (Newsroom / MCP Ready)",
+  "title": "Prediction Market De-Vig & Distortion Telemetry (Newsroom/MCP)",
   "description": "Impersonal event-probability normalizer for journalists, researchers & AI news agents. Strips multi-outcome overround vig via Shin (1993) & Power solvers, grades thin-book headline distortion, and extracts resolution fine print. Not financial or wagering advice.",
   "version": "0.1",
   "buildTag": "latest",

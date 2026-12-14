@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "hyperliquid-hip3-microstructure-mcp",
-  "title": "Hyperliquid & HIP-3 Multi-DEX Fee, Margin-Tier & L2 Depth Telemetry (MCP Ready)",
+  "title": "Hyperliquid & HIP-3 Fee, Margin & L2 Depth Telemetry (AI/MCP)",
   "description": "Impersonal, read-only Hyperliquid & HIP-3 multi-DEX (native, xyz, io, para) fee regime, stepped marginTables MMR, isolated ADL backstop, and 5bps/15bps L2 USD depth normalizer for AI Agents & MCP clients. Objective public protocol data; not investment advice.",
   "version": "0.1",
   "buildTag": "latest",
