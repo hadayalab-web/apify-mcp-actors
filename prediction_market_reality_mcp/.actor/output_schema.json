@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Normalized Event Reality & Crowd-Distortion Cards",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Event Reality & De-Vigged Probability Cards (JSON Dataset)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

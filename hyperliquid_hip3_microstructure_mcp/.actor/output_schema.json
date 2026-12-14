@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Normalized Hyperliquid & HIP-3 Microstructure Telemetry Cards",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "HIP-3 & Native Perp Microstructure Cards (JSON Dataset)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

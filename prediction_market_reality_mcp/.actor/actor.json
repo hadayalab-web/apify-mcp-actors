@@ -2,13 +2,14 @@
   "actorSpecification": 1,
   "name": "prediction-market-reality-mcp",
   "title": "Prediction Market Reality & Crowd-Distortion Card (Newsroom / MCP Ready)",
-  "description": "Impersonal, non-advisory event-probability normalizer for journalists, writers, researchers, and AI news agents. Strips multi-outcome overround vig via Shin (1993) & Power solvers, flags thin-book 'Fake Headline Odds' liquidity distortion on CLOB orderbooks, and extracts resolution source & fine-print deadline clauses. Epistemic news-probability telemetry only; not financial, trading, or wagering advice.",
+  "description": "Impersonal event-probability normalizer for journalists, researchers & AI news agents. Strips multi-outcome overround vig via Shin (1993) & Power solvers, grades thin-book headline distortion, and extracts resolution fine print. Not financial or wagering advice.",
   "version": "0.1",
   "buildTag": "latest",
   "meta": {
     "templateId": "python-start"
   },
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "readme": "../README.md",
   "dockerfile": "../Dockerfile",
   "storages": {

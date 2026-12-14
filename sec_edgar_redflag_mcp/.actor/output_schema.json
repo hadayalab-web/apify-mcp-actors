@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Normalized SEC EDGAR Company Telemetry Cards",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "SEC EDGAR Telemetry Cards (JSON Dataset)",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

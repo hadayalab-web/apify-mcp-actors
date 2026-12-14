@@ -2,13 +2,14 @@
   "actorSpecification": 1,
   "name": "sec-edgar-redflag-mcp",
   "title": "SEC EDGAR Financial Statement & Filing Telemetry (AI/MCP Ready)",
-  "description": "Deterministic SEC EDGAR XBRL & Submissions normalizer for AI Agents and MCP clients. Converts raw multi-megabyte SEC 10-K/10-Q/8-K/Form 4 JSON into compact, zero-hallucination accounting ratio & filing velocity cards. Objective public filing data only; not investment advice.",
+  "description": "Deterministic SEC EDGAR XBRL & Submissions normalizer for AI Agents and MCP clients. Converts multi-MB 10-K/8-K/Form 4 JSON into compact ~400-token accounting ratio & filing velocity cards. Objective public filing data only; not investment advice.",
   "version": "0.1",
   "buildTag": "latest",
   "meta": {
     "templateId": "python-start"
   },
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
   "readme": "../README.md",
   "dockerfile": "../Dockerfile",
   "storages": {
