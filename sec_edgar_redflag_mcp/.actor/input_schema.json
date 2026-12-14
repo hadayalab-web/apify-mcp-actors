@@ -1,0 +1,22 @@
+{
+  "title": "SEC EDGAR Telemetry Card Input",
+  "description": "Provide US stock tickers (e.g. NVDA, AAPL, SMCI) or 10-digit SEC CIKs to retrieve compact, LLM-ready XBRL financial ratios and recent Form 4 / 8-K filing counts directly from official SEC EDGAR APIs.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tickers_or_ciks": {
+      "title": "Tickers or CIKs",
+      "type": "array",
+      "description": "List of US stock tickers or SEC CIK numbers (max 25 per run).",
+      "editor": "stringList",
+      "default": ["AAPL", "NVDA"]
+    },
+    "include_markdown_brief": {
+      "title": "Include Compact Markdown Brief (~350 tokens)",
+      "type": "boolean",
+      "description": "Include an AI-agent-ready Markdown summary table alongside structured JSON fields.",
+      "default": true
+    }
+  },
+  "required": ["tickers_or_ciks"]
+}

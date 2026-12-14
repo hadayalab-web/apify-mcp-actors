@@ -1,0 +1,30 @@
+{
+  "title": "Prediction Market Event Reality & Crowd-Distortion Query",
+  "description": "Impersonal editorial/research query for public event probabilities. Zero trading or wagering parameters.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Event Search Keywords or Slugs",
+      "type": "array",
+      "description": "Event topic keywords or slugs to inspect (e.g. ['Fed Decision', 'French Presidential Election']). Max 10 queries per run.",
+      "editor": "stringList",
+      "default": ["Fed Decision", "French Presidential"]
+    },
+    "top_outcomes_limit": {
+      "title": "Top Outcomes to Display per Event",
+      "type": "integer",
+      "description": "Number of top de-vigged outcomes included in the compact ~300-token card.",
+      "default": 6,
+      "minimum": 2,
+      "maximum": 15
+    },
+    "include_markdown_brief": {
+      "title": "Include ~300-Token Newsroom Markdown Card",
+      "type": "boolean",
+      "description": "Include a compact, LLM-ready non-advisory Markdown reality card.",
+      "default": true
+    }
+  },
+  "required": ["queries"]
+}

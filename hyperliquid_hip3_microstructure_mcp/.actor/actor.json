@@ -1,0 +1,39 @@
+{
+  "actorSpecification": 1,
+  "name": "hyperliquid-hip3-microstructure-mcp",
+  "title": "Hyperliquid & HIP-3 Multi-DEX Fee, Margin-Tier & L2 Depth Telemetry (MCP Ready)",
+  "description": "Impersonal, read-only HyperCore & HIP-3 multi-DEX (native, xyz, io, para) protocol and L2 orderbook normalizer for AI Agents & MCP clients. Detects Growth Mode (0.3/0.9 bps) vs Non-Growth 10x fee traps (3.0/9.0 bps), resolves multi-tier marginTables maintenance margin schedules, flags missing-backstop ADL markets, and computes live 5bps/15bps USD book depth. Objective public protocol data only; not investment advice.",
+  "version": "0.1",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "readme": "../README.md",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Normalized Hyperliquid & HIP-3 Microstructure Telemetry Cards",
+      "views": {
+        "overview": {
+          "title": "HIP-3 & Native Perp Microstructure Telemetry",
+          "transformation": {
+            "fields": [
+              "coin",
+              "dex_namespace",
+              "mark_px",
+              "maker_fee_bps",
+              "taker_fee_bps",
+              "is_10x_non_growth_fee_trap",
+              "has_backstop_liquidator_vault",
+              "l2_bid_depth_15bps_usd",
+              "l2_ask_depth_15bps_usd",
+              "annualized_funding_pct"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

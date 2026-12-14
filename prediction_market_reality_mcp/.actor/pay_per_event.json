@@ -1,0 +1,12 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor Startup",
+    "eventDescription": "One-time initialization per run.",
+    "eventPriceUsd": 0.005
+  },
+  "event-reality-card": {
+    "eventTitle": "Normalized Event Reality & Crowd-Distortion Card",
+    "eventDescription": "Charged per normalized multi-outcome event card (Shin/Power de-vigged probabilities, thin-book headline distortion score, and resolution fine-print summary).",
+    "eventPriceUsd": 0.005
+  }
+}

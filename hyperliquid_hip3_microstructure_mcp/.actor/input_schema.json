@@ -1,0 +1,22 @@
+{
+  "title": "Hyperliquid & HIP-3 Multi-DEX Microstructure Telemetry Input",
+  "description": "Impersonal public market query parameters. Do NOT pass personal wallet addresses, account balances, or risk profiles.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "coins": {
+      "title": "Perpetual Market Identifiers",
+      "type": "array",
+      "description": "List of native or HIP-3 perpetual symbols (e.g. ['BTC', 'xyz:NVDA', 'xyz:MSTR', 'xyz:JPY', 'io:NVDA']). Maximum 25 symbols per call.",
+      "editor": "stringList",
+      "default": ["BTC", "xyz:NVDA", "xyz:MSTR", "xyz:JPY"]
+    },
+    "include_markdown_brief": {
+      "title": "Include ~300-Token Agent Markdown Card",
+      "type": "boolean",
+      "description": "Include a compact, LLM-optimized non-advisory Markdown telemetry card alongside structured JSON.",
+      "default": true
+    }
+  },
+  "required": ["coins"]
+}

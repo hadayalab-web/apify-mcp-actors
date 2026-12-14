@@ -1,0 +1,12 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor Startup",
+    "eventDescription": "One-time initialization and multi-DEX metadata registry load per run.",
+    "eventPriceUsd": 0.005
+  },
+  "hip3-microstructure-card": {
+    "eventTitle": "Normalized Hyperliquid / HIP-3 Microstructure Telemetry Card",
+    "eventDescription": "Charged per normalized perpetual market card (fee schedule, multi-tier marginTables MMR, backstop/ADL flag, and live 5bps/15bps L2 USD depth).",
+    "eventPriceUsd": 0.004
+  }
+}

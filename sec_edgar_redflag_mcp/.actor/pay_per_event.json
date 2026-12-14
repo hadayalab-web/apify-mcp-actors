@@ -1,0 +1,12 @@
+{
+  "actor-start": {
+    "eventTitle": "Actor Startup",
+    "eventDescription": "One-time initialization per run.",
+    "eventPriceUsd": 0.005
+  },
+  "company-redflag-card": {
+    "eventTitle": "Normalized SEC EDGAR Company Telemetry Card",
+    "eventDescription": "Charged per successfully fetched and normalized SEC CIK/Ticker XBRL + Submissions telemetry card.",
+    "eventPriceUsd": 0.008
+  }
+}
