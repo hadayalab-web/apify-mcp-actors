@@ -25,11 +25,11 @@ This Actor uses Apify Pay-Per-Event (PPE) billing so automated agents pay strict
 
 **Cost Derivation Formula:**
 
-$$\text{Total Run Cost} = \$0.005 + (\$0.008 \times N_{\text{resolved}})$$
+**Total Run Cost = $0.005 + ($0.008 × N_resolved)**
 
-* **5 S&P 500 Issuers (`AAPL`, `NVDA`, `MSFT`, `AMZN`, `GOOGL`)**: $\$0.005 + (5 \times \$0.008) = \$0.045$ total.
-* **5 Requested Tickers Where 1 Ticker Is Invalid**: $\$0.005 + (4 \times \$0.008) + (1 \times \$0.000) = \$0.037$ total.
-* **Maximum 25-Issuer Batch (All Resolved)**: $\$0.005 + (25 \times \$0.008) = \$0.205$ total.
+* **5 S&P 500 Issuers (`AAPL`, `NVDA`, `MSFT`, `AMZN`, `GOOGL`)**: `$0.005 + (5 × $0.008) = $0.045` total.
+* **5 Requested Tickers Where 1 Ticker Is Invalid**: `$0.005 + (4 × $0.008) + (1 × $0.000) = $0.037` total.
+* **Maximum 25-Issuer Batch (All Resolved)**: `$0.005 + (25 × $0.008) = $0.205` total.
 
 ## How to Connect Claude, Cursor, and Antigravity via Apify MCP Server?
 

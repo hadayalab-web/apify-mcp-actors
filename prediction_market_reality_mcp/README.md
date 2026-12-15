@@ -42,8 +42,8 @@ In a multi-outcome event (such as a central bank rate decision or a multi-candid
 
 To isolate calibrated consensus probabilities, the Actor solves two independent econometric models on the observed outcome simplex:
 
-* **Shin (1991, 1993) Insider-Adjusted True Probabilities (`shin_devig_true_pct`, `shin_insider_z`)**: Models a market maker quoting prices against a fraction $z$ (`shin_insider_z`) of informed flow amid uninformed noise traders. Solving the non-linear Shin constraint $\sum_{i=1}^{N} p_i(z) = 1$ compresses inflated longshot odds far more aggressively than liquid favorites.
-* **Power Method True Probabilities (`power_devig_true_pct`, `power_exponent_k`)**: Implements the Clarke, Kovalchik & Ingram (2017) constant-elasticity calibration by numerically solving $\sum_{i=1}^{N} q_i^{k} = 1$ for exponent $k > 1$ (`power_exponent_k`), providing an independent benchmark for non-linear vig removal.
+* **Shin (1991, 1993) Insider-Adjusted True Probabilities (`shin_devig_true_pct`, `shin_insider_z`)**: Models a market maker quoting prices against a fraction *z* (`shin_insider_z`) of informed flow amid uninformed noise traders. Solving the non-linear Shin constraint Σᵢ (πᵢ)^k* = 1 compresses inflated longshot odds far more aggressively than liquid favorites.
+* **Power Method True Probabilities (`power_devig_true_pct`, `power_exponent_k`)**: Implements the Clarke, Kovalchik & Ingram (2017) constant-elasticity calibration by numerically solving Σᵢ (πᵢ)^k* = 1 for exponent $k > 1$ (`power_exponent_k`), providing an independent benchmark for non-linear vig removal.
 * **Tail Inflation Basis Points (`flb_tail_inflation_bps`)**: Quantifies per-outcome distortion in basis points (`100 bps = 1.00 percentage point`), allowing journalists to state precisely how much a raw headline quote overstates a tail outcome relative to calibrated probability.
 
 ## Auditing Thin Orderbooks and Multi-Outcome Crowd Distortions
